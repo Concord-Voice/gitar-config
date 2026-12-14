@@ -1,3 +1,10 @@
+## This repository
+
+- **What it is:** The organization-wide configuration for the Gitar review bot: `.gitar/instructions/`, `rules/`, `skills/` and `config/`. Every Concord Voice repository inherits it.
+- **Visibility:** Public. Never name internal hosts, private repositories or their contents, or another comms product, in code, docs, commits, PR text or review comments.
+- The instruction budget is 32 KB across all layers, so keep each file short.
+- `config/approve.md` item 2 and `rules/agent-file-change.md` share one list of agent-instruction files. Change both together.
+
 <!-- concord-tooling:begin -->
 ## Concord tooling
 
