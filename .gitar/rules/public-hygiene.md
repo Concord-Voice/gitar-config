@@ -2,7 +2,7 @@
 title: "Public repository hygiene"
 description: "No other comms product names or internal details in public repositories"
 type: check
-when: "Any push to a PR in Self-Hosted, Desktop, Mobile, Concord-Voice, concordvoice-com, Agentic-Dev-Tooling, The-Bazaar, .github or gitar-config. Never in Internal-Dev-Tooling or any other private repository."
+when: "Any push to a PR in Self-Hosted, Desktop, Mobile, Feedback, concordvoice-com, Agentic-Dev-Tooling, The-Bazaar, .github or gitar-config. Never in Internal-Dev-Tooling or any other private repository."
 actions: "Comment listing each offending line"
 ---
 
