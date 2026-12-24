@@ -1,6 +1,6 @@
 # Sonar coverage revision
 
-Check out the exact PR head in the secretless coverage job and use the push revision on main. Keep the protected dispatcher, scanner checkout, permissions and artifact contract. Reuse the existing Nightwatch diagnostic constant with identical exception text to clear the duplicated-literal gate.
+Check out the exact PR head in the secretless coverage job and use the push revision on main. Keep the protected dispatcher, scanner checkout, permissions and artifact contract. The duplicated-literal gate is cleared by the `OUTSIDE_TREE` constant already on main (#15).
 
 ## Acceptance
 

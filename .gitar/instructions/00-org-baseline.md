@@ -29,7 +29,7 @@ Concord Voice is a privacy-first, E2EE real-time communications platform. Assume
 
 ## Public repositories
 
-Self-Hosted, Desktop, Concord-Voice, concordvoice-com, Agentic-Dev-Tooling, The-Bazaar, .github and gitar-config are public. In these, never name another comms product in code, comments, tests, docs, changelogs, PR titles, PR bodies or review comments; say "major comms platforms" or describe the behavior. Never name internal hosts or private repository internals.
+Self-Hosted, Desktop, Mobile, Feedback, concordvoice-com, Agentic-Dev-Tooling, The-Bazaar, .github and gitar-config are public. In these, never name another comms product in code, comments, tests, docs, changelogs, PR titles, PR bodies or review comments; say "major comms platforms" or describe the behavior. Never name internal hosts or private repository internals.
 
 ## Change discipline
 
